@@ -9,7 +9,7 @@ MPA환경으로 제작되었던 페이지를 좀 더 원활하게 동작하게�
 
 개인 기여도 : 100%
 
-제작 기간: 2023.07 ~ 2024.04
+제작 기간: 2023.07 ~ 2023.08
 
 ## UI
 <img src="https://github.com/seungwoo505/ECGM-edit-Version/blob/main/mainScreen.png" height="500"/>
