@@ -1,0 +1,207 @@
+﻿"기기","화면 구분","화면명 또는 제품 ID","경로","회차","LCP(ms)","CLS","FCP(ms)","TBT(ms)","관측 LCP(ms)","문서 전송(바이트)","전체 전송(바이트)","요청 수","실패 요청 수"
+"모바일","공개 메뉴","홈","/",1,982,0,907,42.5,413,7689,220588,24,0
+"모바일","공개 메뉴","영업종목","/AboutUs/BusinessItem",1,905.4,0,905.4,21.5,63,4645,162865,13,0
+"모바일","공개 메뉴","인증서 및 수상","/AboutUs/Cretificates",1,906.3,0,906.3,29,101,6820,318224,30,0
+"모바일","공개 메뉴","인사말","/AboutUs/Greeting",1,906.5,0,906.5,21,111,5252,228319,14,0
+"모바일","공개 메뉴","회사연혁","/AboutUs/History",1,907.4,0,907.4,21,120,5935,164155,13,0
+"모바일","공개 메뉴","오시는 길","/Direction",1,906.7,0,906.7,21,68,4066,377014,14,0
+"모바일","공개 메뉴","제품 분류 홈","/Introduction_to_Item",1,905.3,0,905.3,25.5,112,6508,188490,23,0
+"모바일","공개 메뉴","세척기기류","/Introduction_to_Item/Cleaning_Equipment",1,906.2,0,906.2,26.5,97,7023,185161,22,0
+"모바일","공개 메뉴","취반기기·냉온음수대·배기후드","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood",1,906.7,0,906.7,20,123,6362,180254,18,0
+"모바일","공개 메뉴","협력사","/Introduction_to_Item/Cooperative_Company",1,906.4,0,906.4,32,118,6311,199815,26,0
+"모바일","공개 메뉴","소독기기류","/Introduction_to_Item/Disinfection_Equipment",1,1634,0,909.2,22.5,101,6122,174969,17,0
+"모바일","공개 메뉴","배식대·컨베이어시스템","/Introduction_to_Item/Distribution_Table__ConveyorSystem",1,907.9,0,907.9,24,100,6302,179788,18,0
+"모바일","공개 메뉴","식품가공기기류","/Introduction_to_Item/Food_Processing_Equipment",1,984.5,0,909.5,41.5,176,6985,201008,22,0
+"모바일","공개 메뉴","일반기기류","/Introduction_to_Item/General_Equipment",1,910.1,0,910.1,29,131,7781,188204,22,0
+"모바일","공개 메뉴","열조리기기류","/Introduction_to_Item/Heat_Cooker",1,1645.9,0,907.5,36.5,113,7050,195121,22,0
+"모바일","공개 메뉴","기타기기류","/Introduction_to_Item/Other_Equipment",1,907.4,0,907.4,24,161,5387,168930,15,0
+"모바일","공개 메뉴","냉장기기류","/Introduction_to_Item/Refrigerating_Appliances",1,1632,0,904.4,26.5,94,6992,187838,22,0
+"모바일","공개 메뉴","시공사진","/Performance/ConstructionPhotos",1,907,0,907,21.5,77,6842,219952,27,0
+"모바일","공개 메뉴","거래처","/Performance/MajorClient",1,907.7,0,907.7,24,77,6003,164223,13,0
+"모바일","공개 메뉴","공지사항","/ServiceCenter/Notice",1,912.3,0,912.3,20,75,4228,162448,13,0
+"모바일","공개 메뉴","자료실","/ServiceCenter/Reference_Room",1,909.1,0,909.1,68,130,4936,163156,13,0
+"모바일","공개 메뉴","사후관리","/ServiceCenter/follow_Management",1,906.5,0,906.5,22,102,4525,162745,13,0
+"모바일","제품 상세","작업대","/Introduction_to_Item/General_Equipment/products/p-8kbcip",1,909.8,0,909.8,28,114,7060,175229,19,0
+"모바일","제품 상세","작업대/하부찬장","/Introduction_to_Item/General_Equipment/products/p-1nib1bx",1,982,0,907,21.5,81,6883,176308,19,0
+"모바일","제품 상세","이동식작업대","/Introduction_to_Item/General_Equipment/products/p-ap8aet",1,983.7,0,908.7,26.5,94,6898,174727,18,0
+"모바일","제품 상세","1조세정대","/Introduction_to_Item/General_Equipment/products/p-15lxl8p",1,982.3,0,907.3,23,112,7033,175790,18,0
+"모바일","제품 상세","2조세정대","/Introduction_to_Item/General_Equipment/products/p-1ceip00",1,981.4,0,906.4,22.5,123,7080,178105,19,0
+"모바일","제품 상세","3조 세정대","/Introduction_to_Item/General_Equipment/products/p-17ij5kj",1,982.4,0,907.4,72,101,7068,176622,18,0
+"모바일","제품 상세","담금세정대","/Introduction_to_Item/General_Equipment/products/p-3adm9a",1,982.8,0,907.8,24.5,110,6828,175540,18,0
+"모바일","제품 상세","이동식세정대","/Introduction_to_Item/General_Equipment/products/p-1ak1m86",1,905.9,0,905.9,25,75,6746,174032,18,0
+"모바일","제품 상세","잔반처리대","/Introduction_to_Item/General_Equipment/products/p-1bic2j3",1,905.7,0,905.7,22,81,6826,177738,20,0
+"모바일","제품 상세","이중잔반통","/Introduction_to_Item/General_Equipment/products/p-1fi1sf1",1,909.8,0,909.8,50,91,6360,171549,16,0
+"모바일","제품 상세","다단식선반","/Introduction_to_Item/General_Equipment/products/p-1vboabw",1,978.8,0,903.8,25,151,6945,178386,20,0
+"모바일","제품 상세","식기찬장","/Introduction_to_Item/General_Equipment/products/p-189qlfv",1,909.4,0,909.4,36.5,134,6866,174215,18,0
+"모바일","제품 상세","벽찬장","/Introduction_to_Item/General_Equipment/products/p-bmslmz",1,907.7,0,907.7,34,87,6774,172033,18,0
+"모바일","제품 상세","벽오픈찬장","/Introduction_to_Item/General_Equipment/products/p-sz5rjb",1,979.9,0,904.9,28,77,6745,175494,18,0
+"모바일","제품 상세","벽선반","/Introduction_to_Item/General_Equipment/products/p-b1bznk",1,907.2,0,907.2,28,95,6605,170325,16,0
+"모바일","제품 상세","상부선반","/Introduction_to_Item/General_Equipment/products/p-7ycny4",1,906.4,0,906.4,59,128,6515,171647,16,0
+"모바일","제품 상세","이동식기건조대","/Introduction_to_Item/General_Equipment/products/p-1wi3phx",1,981.1,0,906.1,64,118,6465,172912,16,0
+"모바일","제품 상세","엘형운반차","/Introduction_to_Item/General_Equipment/products/p-1lc586u",1,979.7,0,904.7,48,81,6668,172848,16,0
+"모바일","제품 상세","이동양념무침기","/Introduction_to_Item/General_Equipment/products/p-zzfxcp",1,982.7,0,907.7,61,86,6290,172243,16,0
+"모바일","제품 상세","서비스운반차","/Introduction_to_Item/General_Equipment/products/p-10esd39",1,981.3,0,906.3,29,113,6609,176120,18,0
+"모바일","제품 상세","소쿠리운반차","/Introduction_to_Item/General_Equipment/products/p-16w0a5t",1,981.3,0,906.3,51,84,6426,172379,16,0
+"모바일","제품 상세","튀김운반차","/Introduction_to_Item/General_Equipment/products/p-1pg963n",1,980.5,0,905.5,59,121,6399,172227,16,0
+"모바일","제품 상세","수저분회수차","/Introduction_to_Item/General_Equipment/products/p-4kimbp",1,980.7,0,905.7,36,132,6437,175773,18,0
+"모바일","제품 상세","수저식판배분대","/Introduction_to_Item/General_Equipment/products/p-rniy98",1,985.3,0,910.3,34,126,6783,175647,18,0
+"모바일","제품 상세","식기디스펜서","/Introduction_to_Item/General_Equipment/products/p-4jioi0",1,907.7,0,907.7,26.5,151,6547,174164,18,0
+"모바일","제품 상세","전기식국보온운반차","/Introduction_to_Item/General_Equipment/products/p-1u44yox",1,982.8,0,907.8,41,98,6781,176696,19,0
+"모바일","제품 상세","국배식대","/Introduction_to_Item/General_Equipment/products/p-16njdzh",1,906,0,906,48,116,6231,171387,16,0
+"모바일","제품 상세","컵회수차","/Introduction_to_Item/General_Equipment/products/p-cfpcmc",1,980.2,0,905.2,26.5,141,6647,176664,19,0
+"모바일","제품 상세","학급배식차","/Introduction_to_Item/General_Equipment/products/p-ul8p4g",1,980.8,0,905.8,52,136,6560,173103,16,0
+"모바일","제품 상세","배식&퇴식운반차","/Introduction_to_Item/General_Equipment/products/p-ed0uvh",1,981,0,906,30,83,5938,175810,19,0
+"모바일","제품 상세","가스렌지(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-1f2g5g",1,980.2,0,905.2,27.5,127,7245,176590,18,0
+"모바일","제품 상세","가스낮은렌지(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-frrlb6",1,981.3,0,906.3,25,91,7294,176787,18,0
+"모바일","제품 상세","가스부침기(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-bdt4te",1,981.8,0,906.8,26.5,134,7359,177511,18,0
+"모바일","제품 상세","가스렌지","/Introduction_to_Item/Heat_Cooker/products/p-8w7m5x",1,981.5,0,906.5,26.5,127,7304,176670,18,0
+"모바일","제품 상세","가스낮은렌지","/Introduction_to_Item/Heat_Cooker/products/p-1g9as4j",1,982.2,0,907.2,27,99,7270,176435,18,0
+"모바일","제품 상세","가스부침기","/Introduction_to_Item/Heat_Cooker/products/p-hn231f",1,981,0,906,22.5,125,7262,178289,19,0
+"모바일","제품 상세","가스회전식국솥","/Introduction_to_Item/Heat_Cooker/products/p-1nmoupe",1,981.4,0,906.4,26,106,7257,178517,19,0
+"모바일","제품 상세","스팀회전식국솥","/Introduction_to_Item/Heat_Cooker/products/p-8dhz5m",1,980.1,0,905.1,26.5,122,7231,178716,19,0
+"모바일","제품 상세","국솥칸트리버시스템","/Introduction_to_Item/Heat_Cooker/products/p-1hjspzt",1,980.8,0,905.8,22,127,5806,181868,20,0
+"모바일","제품 상세","밥배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1p20red",1,986.8,0,911.8,26.5,124,6617,175544,18,0
+"모바일","제품 상세","반찬배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-kuigym",1,980.4,0,905.4,29.5,78,6985,175535,18,0
+"모바일","제품 상세","자율배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1rio8ma",1,905.3,0,905.3,23.5,88,5898,178637,20,0
+"모바일","제품 상세","배식용/퇴식용 콘베이어시스템","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1mkc8zw",1,980.1,0,905.1,24,91,5976,180842,20,0
+"모바일","제품 상세","냉동냉장고-1","/Introduction_to_Item/Refrigerating_Appliances/products/p-77n3kt",1,906.7,0,906.7,24.5,131,6052,170791,16,0
+"모바일","제품 상세","냉동냉장고-2","/Introduction_to_Item/Refrigerating_Appliances/products/p-6doahw",1,981.9,0,906.9,24,85,6053,171946,16,0
+"모바일","제품 상세","냉동냉장고-3","/Introduction_to_Item/Refrigerating_Appliances/products/p-6nnw6v",1,982.4,0,907.4,47,88,6030,171351,16,0
+"모바일","제품 상세","냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-jn2c59",1,984,0,909,69,110,5987,172101,16,0
+"모바일","제품 상세","서랍식냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1gxeldh",1,981,0,906,23.5,153,6037,172800,16,0
+"모바일","제품 상세","받드냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1s9ufp4",1,982.4,0,907.4,51,73,5816,171376,16,0
+"모바일","제품 상세","토핑냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1ufcr0g",1,982.3,0,907.3,23,96,5817,171200,16,0
+"모바일","제품 상세","사각제과쇼케이스","/Introduction_to_Item/Refrigerating_Appliances/products/p-1v7fy8i",1,981.9,0,906.9,26.5,109,5861,174720,18,0
+"모바일","제품 상세","음료냉장고","/Introduction_to_Item/Refrigerating_Appliances/products/p-19gbi09",1,982.5,0,907.5,54,116,5954,171350,16,0
+"모바일","제품 상세","냉동창고","/Introduction_to_Item/Refrigerating_Appliances/products/p-1jvxm22",1,982,0,907,29,119,6093,179197,20,0
+"모바일","제품 상세","도어타입세척기","/Introduction_to_Item/Cleaning_Equipment/products/p-i3qyn7",1,907.6,0,907.6,52,113,5886,171154,16,0
+"모바일","제품 상세","랙콘베이어타입세척기","/Introduction_to_Item/Cleaning_Equipment/products/p-cdqi0g",1,905.3,0,905.3,47,167,7150,172343,16,0
+"모바일","제품 상세","플라이트타입 1TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-17wc70m",1,906,0,906,43,125,7003,171604,16,0
+"모바일","제품 상세","플라이트타입 1TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-gbd9km",1,906.7,0,906.7,59,79,7036,171317,16,0
+"모바일","제품 상세","플라이트타입 2TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-1tukq33",1,907,0,907,63,93,7038,171473,16,0
+"모바일","제품 상세","플라이트타입 2TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-1a4edcv",1,906.7,0,906.7,28.5,105,7052,171436,16,0
+"모바일","제품 상세","플라이트타입 3TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-1w6rbio",1,907.3,0,907.3,28,86,7080,171401,16,0
+"모바일","제품 상세","플라이트타입 3TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-8at15c",1,908.9,0,908.9,65,95,7066,171188,16,0
+"모바일","제품 상세","미니플라이트타입","/Introduction_to_Item/Cleaning_Equipment/products/p-2bj3ay",1,905.1,0,905.1,45,108,6906,171355,16,0
+"모바일","제품 상세","가스부스타","/Introduction_to_Item/Cleaning_Equipment/products/p-175d99r",1,981.1,0,906.1,51,123,7042,172878,16,0
+"모바일","제품 상세","전기식기소독고","/Introduction_to_Item/Disinfection_Equipment/products/p-qms445",1,980.8,0,905.8,25,115,7259,180557,20,0
+"모바일","제품 상세","손세정대(페달식)","/Introduction_to_Item/Disinfection_Equipment/products/p-o7k4wm",1,907.3,0,907.3,46,94,6317,170378,16,0
+"모바일","제품 상세","HACCP","/Introduction_to_Item/Disinfection_Equipment/products/p-1xgtsww",1,980.3,0,905.3,27.5,93,6450,186561,25,0
+"모바일","제품 상세","야채절단기 (HMV-200)","/Introduction_to_Item/Food_Processing_Equipment/products/p-hsopn0",1,981.3,0,906.3,26,99,6744,178131,18,0
+"모바일","제품 상세","야채절단기 (채고야 500)","/Introduction_to_Item/Food_Processing_Equipment/products/p-puhg4d",1,982.5,0,907.5,25,84,6579,176001,18,0
+"모바일","제품 상세","민서기 (M-22S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-lwx6il",1,983,0,908,47,90,6606,173258,16,0
+"모바일","제품 상세","민서기 (M-12S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-9vnhj6",1,985,0,910,67,158,6569,173337,16,0
+"모바일","제품 상세","민서기 (MN-22S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-1g1azvr",1,982.1,0,907.1,53,104,6575,173181,16,0
+"모바일","제품 상세","감자탈피기","/Introduction_to_Item/Food_Processing_Equipment/products/p-15ww5mz",1,908.1,0,908.1,47,127,6736,171776,16,0
+"모바일","제품 상세","슬라이서 (HS 시리즈)","/Introduction_to_Item/Food_Processing_Equipment/products/p-1ivy1iv",1,982.5,0,907.5,42.5,110,7274,178193,18,0
+"모바일","제품 상세","슬라이서 (GS 시리즈)","/Introduction_to_Item/Food_Processing_Equipment/products/p-ydeq96",1,980.3,0,905.3,29,126,7058,178645,18,0
+"모바일","제품 상세","냉온음수대","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-d928io",1,981.7,0,906.7,44,96,6894,179200,20,0
+"모바일","제품 상세","수압식세미기","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-1uy5jbv",1,980.5,0,905.5,55,94,6623,172451,16,0
+"모바일","제품 상세","배기후드","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-1ao49qt",1,979.4,0,904.4,28,128,5893,179366,20,0
+"모바일","제품 상세","주방환기 모듈 천장시스템","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-u9obd3",1,984,0,909,26,102,5938,175375,18,0
+"PC","공개 메뉴","홈","/",1,306.2,0,246.2,0,152,7689,216752,24,0
+"PC","공개 메뉴","영업종목","/AboutUs/BusinessItem",1,245.9,0,245.9,0,159,4645,167956,16,0
+"PC","공개 메뉴","인증서 및 수상","/AboutUs/Cretificates",1,245.9,0,245.9,0,137,6820,318224,30,0
+"PC","공개 메뉴","인사말","/AboutUs/Greeting",1,397.4,0,245.5,0,123,5252,220346,19,0
+"PC","공개 메뉴","회사연혁","/AboutUs/History",1,246.6,0,246.6,0,126,5935,164155,13,0
+"PC","공개 메뉴","오시는 길","/Direction",1,461.5,0,247.6,0,99,4066,377014,14,0
+"PC","공개 메뉴","제품 분류 홈","/Introduction_to_Item",1,245.4,0,245.4,0,89,6508,188490,23,0
+"PC","공개 메뉴","세척기기류","/Introduction_to_Item/Cleaning_Equipment",1,246,0,246,0,128,7023,185161,22,0
+"PC","공개 메뉴","취반기기·냉온음수대·배기후드","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood",1,378.9,0,245.5,0,77,6362,180254,18,0
+"PC","공개 메뉴","협력사","/Introduction_to_Item/Cooperative_Company",1,246.8,0,246.8,0,84,6311,199815,26,0
+"PC","공개 메뉴","소독기기류","/Introduction_to_Item/Disinfection_Equipment",1,378,0,245.6,0,131,6122,174969,17,0
+"PC","공개 메뉴","배식대·컨베이어시스템","/Introduction_to_Item/Distribution_Table__ConveyorSystem",1,385.4,0,247.9,0,146,6302,179788,18,0
+"PC","공개 메뉴","식품가공기기류","/Introduction_to_Item/Food_Processing_Equipment",1,246.6,0,246.6,0,117,6985,201008,22,0
+"PC","공개 메뉴","일반기기류","/Introduction_to_Item/General_Equipment",1,246.9,0,246.9,0,128,7781,188204,22,0
+"PC","공개 메뉴","열조리기기류","/Introduction_to_Item/Heat_Cooker",1,244.5,0,244.5,0,135,7050,195121,22,0
+"PC","공개 메뉴","기타기기류","/Introduction_to_Item/Other_Equipment",1,247.2,0,247.2,0,113,5387,168930,15,0
+"PC","공개 메뉴","냉장기기류","/Introduction_to_Item/Refrigerating_Appliances",1,400.6,0,246.1,0,86,6992,187838,22,0
+"PC","공개 메뉴","시공사진","/Performance/ConstructionPhotos",1,326.5,0,246.5,0,107,6842,477816,27,0
+"PC","공개 메뉴","거래처","/Performance/MajorClient",1,247.1,0,247.1,0,124,6003,164223,13,0
+"PC","공개 메뉴","공지사항","/ServiceCenter/Notice",1,247.2,0,247.2,0,91,4228,162448,13,0
+"PC","공개 메뉴","자료실","/ServiceCenter/Reference_Room",1,245.3,0,245.3,0,103,4936,163156,13,0
+"PC","공개 메뉴","사후관리","/ServiceCenter/follow_Management",1,247.5,0,247.5,0,109,4525,162745,13,0
+"PC","제품 상세","작업대","/Introduction_to_Item/General_Equipment/products/p-8kbcip",1,248,0,248,0,77,7060,173798,18,0
+"PC","제품 상세","작업대/하부찬장","/Introduction_to_Item/General_Equipment/products/p-1nib1bx",1,247.4,0,247.4,0,112,6883,174216,18,0
+"PC","제품 상세","이동식작업대","/Introduction_to_Item/General_Equipment/products/p-ap8aet",1,246.5,0,246.5,0,83,6898,172480,17,0
+"PC","제품 상세","1조세정대","/Introduction_to_Item/General_Equipment/products/p-15lxl8p",1,248.8,0,248.8,0,96,7033,174297,17,0
+"PC","제품 상세","2조세정대","/Introduction_to_Item/General_Equipment/products/p-1ceip00",1,245.2,0,245.2,0,100,7080,176066,18,0
+"PC","제품 상세","3조 세정대","/Introduction_to_Item/General_Equipment/products/p-17ij5kj",1,246.9,0,246.9,0,116,7068,174561,17,0
+"PC","제품 상세","담금세정대","/Introduction_to_Item/General_Equipment/products/p-3adm9a",1,245.6,0,245.6,0,100,6828,173480,17,0
+"PC","제품 상세","이동식세정대","/Introduction_to_Item/General_Equipment/products/p-1ak1m86",1,246,0,246,0,131,6746,172274,17,0
+"PC","제품 상세","잔반처리대","/Introduction_to_Item/General_Equipment/products/p-1bic2j3",1,249,0,249,0,121,6826,175932,19,0
+"PC","제품 상세","이중잔반통","/Introduction_to_Item/General_Equipment/products/p-1fi1sf1",1,245.9,0,245.9,0,71,6360,172814,16,0
+"PC","제품 상세","다단식선반","/Introduction_to_Item/General_Equipment/products/p-1vboabw",1,245.2,0,245.2,0,93,6945,177576,19,0
+"PC","제품 상세","식기찬장","/Introduction_to_Item/General_Equipment/products/p-189qlfv",1,251.2,0,251.2,0,142,6866,172408,17,0
+"PC","제품 상세","벽찬장","/Introduction_to_Item/General_Equipment/products/p-bmslmz",1,247.7,0,247.7,0,98,6774,170749,17,0
+"PC","제품 상세","벽오픈찬장","/Introduction_to_Item/General_Equipment/products/p-sz5rjb",1,247.1,0,247.1,0,109,6745,175217,17,0
+"PC","제품 상세","벽선반","/Introduction_to_Item/General_Equipment/products/p-b1bznk",1,245.6,0,245.6,0,90,6605,169858,16,0
+"PC","제품 상세","상부선반","/Introduction_to_Item/General_Equipment/products/p-7ycny4",1,245.3,0,245.3,0,137,6515,171279,16,0
+"PC","제품 상세","이동식기건조대","/Introduction_to_Item/General_Equipment/products/p-1wi3phx",1,246.4,0,246.4,0,120,6465,172913,16,0
+"PC","제품 상세","엘형운반차","/Introduction_to_Item/General_Equipment/products/p-1lc586u",1,252,0,252,0,151,6668,172124,16,0
+"PC","제품 상세","이동양념무침기","/Introduction_to_Item/General_Equipment/products/p-zzfxcp",1,246.3,0,246.3,0,70,6290,171076,16,0
+"PC","제품 상세","서비스운반차","/Introduction_to_Item/General_Equipment/products/p-10esd39",1,247.9,0,247.9,0,109,6609,173927,17,0
+"PC","제품 상세","소쿠리운반차","/Introduction_to_Item/General_Equipment/products/p-16w0a5t",1,245.9,0,245.9,0,104,6426,172818,16,0
+"PC","제품 상세","튀김운반차","/Introduction_to_Item/General_Equipment/products/p-1pg963n",1,246.5,0,246.5,0,72,6399,172177,16,0
+"PC","제품 상세","수저분회수차","/Introduction_to_Item/General_Equipment/products/p-4kimbp",1,246.4,0,246.4,0,102,6437,173886,17,0
+"PC","제품 상세","수저식판배분대","/Introduction_to_Item/General_Equipment/products/p-rniy98",1,245.9,0,245.9,0,120,6783,173579,17,0
+"PC","제품 상세","식기디스펜서","/Introduction_to_Item/General_Equipment/products/p-4jioi0",1,245.3,0,245.3,0,119,6547,172308,17,0
+"PC","제품 상세","전기식국보온운반차","/Introduction_to_Item/General_Equipment/products/p-1u44yox",1,244.9,0,244.9,0,140,6781,174747,18,0
+"PC","제품 상세","국배식대","/Introduction_to_Item/General_Equipment/products/p-16njdzh",1,245.2,0,245.2,0,80,6231,170879,16,0
+"PC","제품 상세","컵회수차","/Introduction_to_Item/General_Equipment/products/p-cfpcmc",1,246.6,0,246.6,0,78,6647,174945,18,0
+"PC","제품 상세","학급배식차","/Introduction_to_Item/General_Equipment/products/p-ul8p4g",1,249,0,249,0,98,6560,172781,16,0
+"PC","제품 상세","배식&퇴식운반차","/Introduction_to_Item/General_Equipment/products/p-ed0uvh",1,245.8,0,245.8,0,103,5938,173786,18,0
+"PC","제품 상세","가스렌지(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-1f2g5g",1,247.3,0,247.3,0,120,7245,176084,17,0
+"PC","제품 상세","가스낮은렌지(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-frrlb6",1,248.5,0,248.5,0,117,7294,174565,17,0
+"PC","제품 상세","가스부침기(노브점화방식)","/Introduction_to_Item/Heat_Cooker/products/p-bdt4te",1,245.4,0,245.4,0,83,7359,175214,17,0
+"PC","제품 상세","가스렌지","/Introduction_to_Item/Heat_Cooker/products/p-8w7m5x",1,247.8,0,247.8,0,78,7304,174619,17,0
+"PC","제품 상세","가스낮은렌지","/Introduction_to_Item/Heat_Cooker/products/p-1g9as4j",1,247.6,0,247.6,0,84,7270,174836,17,0
+"PC","제품 상세","가스부침기","/Introduction_to_Item/Heat_Cooker/products/p-hn231f",1,246.4,0,246.4,0,79,7262,176441,18,0
+"PC","제품 상세","가스회전식국솥","/Introduction_to_Item/Heat_Cooker/products/p-1nmoupe",1,245.7,0,245.7,0,86,7257,177836,18,0
+"PC","제품 상세","스팀회전식국솥","/Introduction_to_Item/Heat_Cooker/products/p-8dhz5m",1,246.8,0,246.8,0,124,7231,176513,18,0
+"PC","제품 상세","국솥칸트리버시스템","/Introduction_to_Item/Heat_Cooker/products/p-1hjspzt",1,245.8,0,245.8,0,103,5806,179043,19,0
+"PC","제품 상세","밥배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1p20red",1,246.4,0,246.4,0,84,6617,173505,17,0
+"PC","제품 상세","반찬배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-kuigym",1,247.7,0,247.7,0,95,6985,173249,17,0
+"PC","제품 상세","자율배식대","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1rio8ma",1,246.7,0,246.7,0,75,5898,176922,19,0
+"PC","제품 상세","배식용/퇴식용 콘베이어시스템","/Introduction_to_Item/Distribution_Table__ConveyorSystem/products/p-1mkc8zw",1,246.5,0,246.5,0,96,5976,176986,19,0
+"PC","제품 상세","냉동냉장고-1","/Introduction_to_Item/Refrigerating_Appliances/products/p-77n3kt",1,249.6,0,249.6,0,119,6052,169881,16,0
+"PC","제품 상세","냉동냉장고-2","/Introduction_to_Item/Refrigerating_Appliances/products/p-6doahw",1,245.4,0,245.4,0,105,6053,170643,16,0
+"PC","제품 상세","냉동냉장고-3","/Introduction_to_Item/Refrigerating_Appliances/products/p-6nnw6v",1,244.9,0,244.9,0,105,6030,171351,16,0
+"PC","제품 상세","냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-jn2c59",1,247.8,0,247.8,0,102,5987,170571,16,0
+"PC","제품 상세","서랍식냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1gxeldh",1,246.2,0,246.2,0,134,6037,171220,16,0
+"PC","제품 상세","받드냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1s9ufp4",1,247.8,0,247.8,0,64,5816,170644,16,0
+"PC","제품 상세","토핑냉장테이블","/Introduction_to_Item/Refrigerating_Appliances/products/p-1ufcr0g",1,247.9,0,247.9,0,78,5817,170864,16,0
+"PC","제품 상세","사각제과쇼케이스","/Introduction_to_Item/Refrigerating_Appliances/products/p-1v7fy8i",1,245.1,0,245.1,0,125,5861,171915,17,0
+"PC","제품 상세","음료냉장고","/Introduction_to_Item/Refrigerating_Appliances/products/p-19gbi09",1,246.1,0,246.1,0,123,5954,170763,16,0
+"PC","제품 상세","냉동창고","/Introduction_to_Item/Refrigerating_Appliances/products/p-1jvxm22",1,246.2,0,246.2,0,88,6093,177108,19,0
+"PC","제품 상세","도어타입세척기","/Introduction_to_Item/Cleaning_Equipment/products/p-i3qyn7",1,246,0,246,0,138,5886,170521,16,0
+"PC","제품 상세","랙콘베이어타입세척기","/Introduction_to_Item/Cleaning_Equipment/products/p-cdqi0g",1,246.8,0,246.8,0,86,7150,171643,16,0
+"PC","제품 상세","플라이트타입 1TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-17wc70m",1,247.9,0,247.9,0,90,7003,171222,16,0
+"PC","제품 상세","플라이트타입 1TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-gbd9km",1,246.8,0,246.8,0,121,7036,170936,16,0
+"PC","제품 상세","플라이트타입 2TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-1tukq33",1,245.5,0,245.5,0,140,7038,170925,16,0
+"PC","제품 상세","플라이트타입 2TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-1a4edcv",1,245.7,0,245.7,0,77,7052,171076,16,0
+"PC","제품 상세","플라이트타입 3TANK 일반형","/Introduction_to_Item/Cleaning_Equipment/products/p-1w6rbio",1,246.4,0,246.4,0,78,7080,170860,16,0
+"PC","제품 상세","플라이트타입 3TANK 건조형","/Introduction_to_Item/Cleaning_Equipment/products/p-8at15c",1,246.9,0,246.9,0,80,7066,170741,16,0
+"PC","제품 상세","미니플라이트타입","/Introduction_to_Item/Cleaning_Equipment/products/p-2bj3ay",1,247.8,0,247.8,0,121,6906,171127,16,0
+"PC","제품 상세","가스부스타","/Introduction_to_Item/Cleaning_Equipment/products/p-175d99r",1,245.9,0,245.9,0,76,7042,172424,16,0
+"PC","제품 상세","전기식기소독고","/Introduction_to_Item/Disinfection_Equipment/products/p-qms445",1,246.2,0,246.2,0,86,7259,178382,19,0
+"PC","제품 상세","손세정대(페달식)","/Introduction_to_Item/Disinfection_Equipment/products/p-o7k4wm",1,245.1,0,245.1,0,87,6317,169998,16,0
+"PC","제품 상세","HACCP","/Introduction_to_Item/Disinfection_Equipment/products/p-1xgtsww",1,245.8,0,245.8,0,137,6450,186545,24,0
+"PC","제품 상세","야채절단기 (HMV-200)","/Introduction_to_Item/Food_Processing_Equipment/products/p-hsopn0",1,246.4,0,246.4,0,98,6744,176298,17,0
+"PC","제품 상세","야채절단기 (채고야 500)","/Introduction_to_Item/Food_Processing_Equipment/products/p-puhg4d",1,246.9,0,246.9,0,88,6579,174221,17,0
+"PC","제품 상세","민서기 (M-22S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-lwx6il",1,245.8,0,245.8,0,81,6606,173164,16,0
+"PC","제품 상세","민서기 (M-12S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-9vnhj6",1,246.8,0,246.8,0,89,6569,173103,16,0
+"PC","제품 상세","민서기 (MN-22S)","/Introduction_to_Item/Food_Processing_Equipment/products/p-1g1azvr",1,246.7,0,246.7,0,93,6575,171940,16,0
+"PC","제품 상세","감자탈피기","/Introduction_to_Item/Food_Processing_Equipment/products/p-15ww5mz",1,249.7,0,249.7,0,155,6736,173248,16,0
+"PC","제품 상세","슬라이서 (HS 시리즈)","/Introduction_to_Item/Food_Processing_Equipment/products/p-1ivy1iv",1,244.7,0,244.7,0,104,7274,175944,17,0
+"PC","제품 상세","슬라이서 (GS 시리즈)","/Introduction_to_Item/Food_Processing_Equipment/products/p-ydeq96",1,247.3,0,247.3,0,80,7058,174825,17,0
+"PC","제품 상세","냉온음수대","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-d928io",1,246.2,0,246.2,0,154,6894,177923,19,0
+"PC","제품 상세","수압식세미기","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-1uy5jbv",1,246.6,0,246.6,0,120,6623,171987,16,0
+"PC","제품 상세","배기후드","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-1ao49qt",1,244.9,0,244.9,0,65,5893,176778,19,0
+"PC","제품 상세","주방환기 모듈 천장시스템","/Introduction_to_Item/Cold_and_Hot_Water_Basin__Exhaust_hood/products/p-u9obd3",1,245.6,0,245.6,0,95,5938,175375,18,0
+"모바일","공개 메뉴","소독기기류","/Introduction_to_Item/Disinfection_Equipment",2,906.9,0,906.9,22,194,6122,174969,17,0
+"모바일","공개 메뉴","열조리기기류","/Introduction_to_Item/Heat_Cooker",2,906.3,0,906.3,24,107,7050,195121,22,0
+"모바일","공개 메뉴","냉장기기류","/Introduction_to_Item/Refrigerating_Appliances",2,906.4,0,906.4,27.5,122,6992,187838,22,0
+"모바일","공개 메뉴","냉장기기류","/Introduction_to_Item/Refrigerating_Appliances",3,905.5,0,905.5,27,120,6992,187838,22,0
+"모바일","공개 메뉴","열조리기기류","/Introduction_to_Item/Heat_Cooker",3,1630.7,0,904.1,25.5,113,7050,195121,22,0
+"모바일","공개 메뉴","소독기기류","/Introduction_to_Item/Disinfection_Equipment",3,906.9,0,906.9,22,132,6122,174969,17,0

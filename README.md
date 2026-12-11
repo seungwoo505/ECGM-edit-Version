@@ -1,5 +1,33 @@
 # 회사 홈페이지
 
+## 로컬 실행과 정적 배포
+
+개발 환경은 Node.js 24 계열과 npm을 기준으로 합니다. 잠금 파일에 기록된 버전을 설치한 뒤 개발 서버를 실행합니다.
+
+```sh
+npm ci
+npm run dev
+```
+
+`npm run lint`로 ESLint를, `npm run typecheck`로 TypeScript를 검사합니다. 배포 전에는 아래 명령으로 정적 사이트를 빌드하고 로컬에서 미리 봅니다.
+
+```sh
+npm run build
+npm start
+```
+
+미리보기 주소는 `http://127.0.0.1:3000`입니다. 운영 서버에는 `out/`의 내용을 배포합니다. 기존 주소로 직접 들어갈 수 있도록 정적 서버에서 확장자 없는 페이지 경로를 대응하는 `.html` 파일에 연결합니다.
+
+제품 카드와 홈의 주요 제품은 `/Introduction_to_Item/분류/products/제품슬러그`로 연결됩니다. `npm start`는 예전 `?item=제품ID` 및 `.html?item=제품ID` 주소도 첫 응답에서 제품 상세 HTML로 제공합니다. 다른 웹 서버나 CDN에서도 같은 성능이 필요하면 빌드 산출물 `out/legacy-product-routes.json`에서 분류 경로와 디코딩한 `item` 값으로 상세 경로를 찾아 내부 재작성하고, 이때 캐시 키에 `item`을 포함합니다. 쿼리 재작성을 지원하지 않는 정적 호스트에서는 분류 HTML이 브라우저를 새 주소로 이동시킵니다. 기존 `.html` 주소를 확장자 없는 주소로 리디렉션할 때는 원래 쿼리를 보존합니다.
+
+제품 분류와 협력사 목록의 두 번째 페이지부터는 `/Introduction_to_Item/분류/page/2`와 같이 독립 HTML을 제공합니다. `npm start`는 예전 `?page=2` 주소와 `.html?page=2` 주소도 해당 HTML에 내부 연결합니다. 다른 웹 서버나 CDN에서 예전 주소의 첫 응답을 동일하게 제공하려면 같은 목록 경로에 `page`가 있고 해당 HTML이 존재할 때 내부 재작성하고, 캐시 키에 `page`를 포함합니다. 제품에 해당하는 `item` 쿼리가 있으면 제품 상세 재작성을 먼저 적용합니다.
+
+`npm start`는 [serve 설정](public/serve.json)에 따라 빌드 해시가 붙는 `/_next/static/` 파일을 브라우저에 1년간 캐시하고 `.avif` 파일을 `image/avif`로 제공합니다. 쿼리 재작성이 없는 정적 호스트의 동작은 `npx --no-install serve out --listen 3001`로 확인할 수 있습니다. 다른 정적 서버나 CDN에서도 `.avif` MIME 유형을 설정하고, 빌드 해시가 붙는 경로에만 `Cache-Control: public, max-age=31536000, immutable`을 설정합니다. HTML, 제품 사진과 PDF는 같은 주소의 내용이 바뀔 수 있습니다.
+
+개발 서버 시작과 빌드 시 `scripts/prepare-assets.mjs`가 카드용 AVIF, 크기별 WebP, 홈 배너를 만들고 `public/download/e-억조카다록.zip`에서 카탈로그 PDF를 준비합니다. 변경이 없는 파일은 다음 실행에서도 재사용합니다. 빌드가 끝나면 Windows에서도 페이지 이동에 필요한 정적 데이터가 브라우저에서 요청하는 경로로 제공됩니다.
+
+오시는 길에 대화형 지도를 표시하려면 빌드 전에 `.env.local`에 `NEXT_PUBLIC_NAVER_MAP_CLIENT_ID`를 설정하고 네이버 클라우드 Maps에 서비스 도메인을 등록합니다. 키가 없어도 주소, 전화번호, 길찾기 링크를 이용할 수 있습니다.
+
 ## 목적
 <https://github.com/seungwoo505/ECGM-project>
 
@@ -41,6 +69,3 @@ MPA에 동작해도 상관없지만 일부환경에 대해서는 SPA에 어울�
 실제 배포한 후에 발생된 현상이라 빠르게 대처하는 것이 중요하다 판단해서 다른 쪽으로 유도하는 방향으로 일단 임시 방편용으로 빠르게 만들고
 
 지속적으로 알아보는 중에 URL에 .html 이 붙어있는 경우 정상적으로 출력되어 링크를 전면 교체했습니다.
-
-## 주의사항
-그때와 마찬가지로 Download 폴더의 pdf파일이 100MB가 넘어 압축했습니다. 정상적인 이용을 위해 압축을 해제해주세요.

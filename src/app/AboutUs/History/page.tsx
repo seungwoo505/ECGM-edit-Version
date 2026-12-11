@@ -1,63 +1,72 @@
-'use client'
-import Image from "next/image";
-import './history.css';
-import Historys from "/public/image/회사소개/회사연혁.jpg";
-import Y10 from "/public/image/회사소개/y10.jpg";
-import Y00 from "/public/image/회사소개/y00.jpg";
-import Y90 from "/public/image/회사소개/y90.jpg";
-import React, { useState } from "react";
+import styles from '../_components/information.module.css';
+import { pageMetadata } from '../../siteMetadata';
 
-export default function History(){
-    const years = [Y10, Y00, Y90];
-	const [year, setYear] = useState<number>(-1);
-	const [year_cheak, setYear_cheak] = useState<String>("");
+export const metadata = pageMetadata('회사연혁', '억조종합기계의 설립부터 공장 이전, 인증 취득과 수상까지 주요 연혁을 연대별로 확인하세요.');
 
-    const year_click = (e:React.MouseEvent) =>{
-		const target = e.target as Element;
-		
-		if(target.id === year_cheak){
-			setYear_cheak("");
-			setYear(-1);
-		}
-        else if(target.id === "y10") {
-			setYear_cheak("y10");
-			setYear(0);
-		}
-        else if(target.id === "y00") {
-			setYear_cheak("y00");
-			setYear(1);
-		}
-        else if(target.id === "y90") {
-			setYear_cheak("y90");
-			setYear(2);
-		}
-    };
+const decades = [
+    {
+        title: '2010년대~현재',
+        events: [
+            ['2020.02', '인천 서구 원전로 8(경서동), 인천서부산업단지 공장 확장·신축 이전'],
+            ['2019.12', 'IBK기업은행 패밀리기업으로 지정'],
+            ['2014.08', 'KS Q ISO 9001:2009 / ISO 9001:2008 국제품질경영시스템 인증 범위 확대 변경'],
+            ['2012.12', '비전기업 인증서 취득(인천시 기술력 대표브랜드 기업 선정)'],
+            ['2012.12', '인천광역시서구중소기업경영자협의회상 표창'],
+            ['2012.09', '건설업 등록(가스시설시공업 제2종)'],
+            ['2011.12', '인천광역시서구청장상 표창'],
+            ['2010.12', '지식경제부장관상 표창'],
+            ['2010.08', '기술혁신형 중소기업(INNO-BIZ) 인증 획득'],
+            ['2010.08', '벤처기업 지정'],
+            ['2010.05', '연구개발전담부서 인정서 획득'],
+            ['2010.03', '건설업 등록(기계설비공사업)'],
+        ],
+    },
+    {
+        title: '2000년대',
+        events: [
+            ['2009.02', '중소기업진흥공단상 표창'],
+            ['2009.01', '무역업 등록'],
+            ['2008.11', '특허청장상 표창'],
+            ['2008.04', '전동회전식솥 발명특허 등록(특허 제10-0822754호)'],
+            ['2007.02', '한국상업용조리기계공업협동조합 표창'],
+            ['2003.12', '전기용품안전인증 획득(전기건조기 외)'],
+            ['2003.08', '인천 서구 중봉대로 376번길 12 공장 확장·신축 이전'],
+            ['2001.04', '국방부조달본부 조달원 등록'],
+            ['2000.06', '정부조달청 업체 등록'],
+            ['2000.01', 'KSA/ISO 9001 국제품질시스템 인증 획득'],
+        ],
+    },
+    {
+        title: '1990년대',
+        events: [
+            ['1999.06', '전기용품 형식승인 업체'],
+            ['1999.05', '중국 베이징 국제 전시회 참가(중국·동남아 시장 진출)'],
+            ['1999.01', '억조종합기계주식회사로 상호 변경, 법인 전환'],
+            ['1998.10', '열사용 기자재 제조사업 허가 취득(제98-37호)'],
+            ['1997.09', '가스용품 제조사업 허가 취득(제97-8-22호)'],
+            ['1997.05', '한국조리기계공업협동조합 조합원 등록(제97-124호)'],
+            ['1993.09', '한샘정공 상호 변경(종합주방기구 전문생산업체 설립 가동)'],
+            ['1992.05', '한샘트롤시스 설립'],
+        ],
+    },
+];
 
-    return(
-        <div className="AboutUs-page AboutUs-page-2">
-			<div className = "cp">
-				<Image src={Historys} alt="회사연혁"/>
-			</div>
-			<div id = {(year === 0 || year === 1|| year === 2) ? "round_cheak" : "round"}>
-				<div id = "y10" className = {year === 0 ? "year_cheak" : "year"} onClick={year_click}>
-					2010년대~현재
-				</div>
-
-				<div id = "y00" className = {year === 1 ? "year_cheak" : "year"} onClick={year_click}>
-					2000년대
-				</div>
-
-				<div id = "y90" className = {year === 2 ? "year_cheak" : "year"} onClick={year_click}>
-					1990년대
-				</div>
-			</div>
-
-			{year_cheak && (
-				<div id = "infomation">
-				<Image id = "info_img" src={years[year]} alt="연혁"/>
-			</div>
-			)
-			}
-		</div>
+export default function History() {
+    return (
+        <div className={styles.timeline}>
+            {decades.map((decade, index) => (
+                <details key={decade.title} name="history-decade" open={index === 0}>
+                    <summary>{decade.title}</summary>
+                    <dl>
+                        {decade.events.map(([month, event]) => (
+                            <div key={event}>
+                                <dt><time dateTime={month.replace('.', '-')}>{month}</time></dt>
+                                <dd>{event}</dd>
+                            </div>
+                        ))}
+                    </dl>
+                </details>
+            ))}
+        </div>
     );
 }

@@ -1,15 +1,12 @@
 import './globals.css';
-import { Inter } from 'next/font/google';
 import Top from './Bar/Top';
 import Buttom from './Bar/Buttom';
-import Script from "next/script";
+import { pageMetadata } from './siteMetadata';
 
-const inter = Inter({ subsets: ['latin'] });
-
-export const metadata = {
-  title: '억조종합기계(주)',
-  description: '억조종합기계에 오신걸 환영합니다.',
-}
+export const metadata = pageMetadata(
+  '업소용 주방기기',
+  '억조종합기계는 업소용 주방과 단체급식에 필요한 장비를 설계하고 생산합니다. 제품과 주방 시공 사례를 확인하세요.',
+);
 
 export default function RootLayout({
   children,
@@ -18,10 +15,9 @@ export default function RootLayout({
 }) {
   return (
     <html lang="ko">
-      <Script strategy='beforeInteractive' src="open API 키 값 입력"/>
-      <body className={inter.className}>
+      <body>
         <Top/>
-        {children}
+        <div id="site-content" tabIndex={-1}>{children}</div>
         <Buttom/>
       </body>
     </html>
